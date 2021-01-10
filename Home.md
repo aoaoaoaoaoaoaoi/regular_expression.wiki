@@ -1,3 +1,5 @@
+Vue + ts + parcelで作成
+
 GitHubPagesでの公開がまとまるまでのメモ
 1. mainブランチの「/dist」以下を指定できないため、mainブランチの「/root」を指定したところtsファイルを認識してエラーになる
 2. mainブランチに「/docs」フォルダを作成して、「/dist」以下をコピーする
@@ -8,4 +10,5 @@ GitHubPagesでの公開がまとまるまでのメモ
 7. gh-pagesという専用のブランチを使用することが分かったので、書き換えなしでビルド→デプロイに変更
 
 ・参考<br>
+[Vue 2.5 + TypeScript 3.0 を Parcel でビルドする](https://qiita.com/bananataro/items/5f27014e06117ec9e91e)
 [Github Actions で gh-pagesにビルド/デプロイする](https://bit.ly/3q85edv)
