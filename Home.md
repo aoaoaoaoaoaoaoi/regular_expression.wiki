@@ -10,5 +10,5 @@ GitHubPagesでの公開がまとまるまでのメモ
 7. gh-pagesという専用のブランチを使用することが分かったので、書き換えなしでビルド→デプロイに変更
 
 ・参考<br>
-[Vue 2.5 + TypeScript 3.0 を Parcel でビルドする](https://qiita.com/bananataro/items/5f27014e06117ec9e91e)
+[Vue 2.5 + TypeScript 3.0 を Parcel でビルドする](https://qiita.com/bananataro/items/5f27014e06117ec9e91e)<br>
 [Github Actions で gh-pagesにビルド/デプロイする](https://bit.ly/3q85edv)
