@@ -1,7 +1,7 @@
-・環境
+## ・環境
 Vue + ts + parcelで作成
 
-・GitHubPagesでの公開がまとまるまでのメモ
+## ・GitHubPagesでの公開がまとまるまでのメモ
 1. mainブランチの「/dist」以下を指定できないため、mainブランチの「/root」を指定したところtsファイルを認識してエラーになる
 2. mainブランチに「/docs」フォルダを作成して、「/dist」以下をコピーする
 3. 「parcel index.html」に「-d」で出力フォルダを指定できたので「/docs」にする
@@ -10,7 +10,7 @@ Vue + ts + parcelで作成
 6. ググるとすでにプッシュ時にビルドして別のブランチにデプロイしてくれるymlがある
 7. gh-pagesという専用のブランチを使用することが分かったので、書き換えなしでビルド→デプロイに変更
 
-・jsとcssが404になっていたので解決メモ
+## ・jsとcssが404になっていたので解決メモ
 1. コンソールを見たところ、取得先URLが以下のようになっていた
 ` https://aoaoaoaoaoaoaoi.github.io/○○.css`
 2. リンク先にアクセスしたところ、404
@@ -25,7 +25,7 @@ Vue + ts + parcelで作成
 9. `npm build` 時に走らせたいparcelのビルドコマンドをpackage.jsonに記載する
 10. 動いた
 
-・参考<br>
+## 参考<br>
 [Vue 2.5 + TypeScript 3.0 を Parcel でビルドする](https://qiita.com/bananataro/items/5f27014e06117ec9e91e)<br>
 [Github Actions で gh-pagesにビルド/デプロイする](https://bit.ly/3q85edv)
 [Parcel でビルドした Web サイトが GitHub Pages で動作しないとき](https://maku.blog/p/m7jw8ju/)
