@@ -29,3 +29,25 @@ Vue + ts + parcelで作成
 [Vue 2.5 + TypeScript 3.0 を Parcel でビルドする](https://qiita.com/bananataro/items/5f27014e06117ec9e91e)<br>
 [Github Actions で gh-pagesにビルド/デプロイする](https://bit.ly/3q85edv)<br>
 [Parcel でビルドした Web サイトが GitHub Pages で動作しないとき](https://maku.blog/p/m7jw8ju/)
+
+## TypeScript + Vue.jsでEnumするメモ
+### 位置について
+```methods```の中ではなく、vue.jsの外に書く<br>
+今回であれば```export default{}```の外、```<script lang="ts"></script>```の中<br>
+
+### 書き方
+#### 定義
+```
+  enum ConversionType {
+      DELETE = '指定した文字列を含まない行を削除',
+      SPACETOTAB = '半角スペースをタブ空白に変換',
+      INSERTCOMMA = '指定回数カンマが出てきた後、さらに次のカンマの手前に指定の文字列を挿入する、次のカンマがない場合は行の最後に文字列を挿入する',
+  }
+```
+#### 使うとき
+```
+ConversionType.DELETE
+```
+### 参考
+[How to use enums (or const) in VueJS?](https://stackoverflow.com/questions/57538539/how-to-use-enums-or-const-in-vuejs)<br>
+[TypeScript enums: How do they work? What can they be used for?](https://2ality.com/2020/01/typescript-enums.html)<br>
